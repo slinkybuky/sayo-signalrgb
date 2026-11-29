@@ -115,8 +115,7 @@ function selectEndpoint(usagePage) {
 export function Initialize() {
 	deviceReady = false;
 	streaming = false;
-
-	device.setFrameRateTarget(60);
+	
 	setLcdSize(DEFAULT_WIDTH, DEFAULT_HEIGHT);
 	initializeLeds();
 
